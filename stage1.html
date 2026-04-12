@@ -28,20 +28,21 @@ function draw() {
   // Without lights, 3D shapes look flat and featureless.
   // ambientLight gives a soft overall glow.
   // directionalLight shines from a specific direction.
-  ambientLight(60);
+  ambientLight(100);
   directionalLight(255, 255, 255, 0.5, 0.5, -1);
 
   // ---------- ROTATION ----------
   // rotateX/Y/Z spin the entire coordinate system.
   // Everything drawn AFTER a rotate call is affected.
   // frameCount keeps increasing → animation.
-  rotateX(frameCount * 0.01);
+  rotateX(frameCount * 0.08);
   rotateY(frameCount * 0.013);
 
   // ---------- MATERIAL ----------
   // normalMaterial() colors each face based on its direction.
   // Great for debugging — you can see which face is which.
-  normalMaterial();
+  // normalMaterial();
+  emissiveMaterial();
 
   // ---------- DRAWING A BOX ----------
   // box(width, height, depth) — all in pixels
